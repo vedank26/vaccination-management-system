@@ -1,0 +1,23 @@
+# Java compiled bytecode
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle
+target/
+build/
+
+# Eclipse/IntelliJ/VSCode
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log/database/temp
+*.log
+*.db
+*.sqlite
